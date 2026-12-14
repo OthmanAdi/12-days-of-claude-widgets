@@ -1,0 +1,22 @@
+[
+  {
+    "case": "قبل نصّ الليل",
+    "input": "رفيق",
+    "expected": "Danke, dir auch!"
+  },
+  {
+    "case": "قبل نصّ الليل",
+    "input": "رسمي",
+    "expected": "Danke, Ihnen auch!"
+  },
+  {
+    "case": "بعد نصّ الليل",
+    "input": "رفيق",
+    "expected": "Dir auch ein frohes neues Jahr!"
+  },
+  {
+    "case": "بعد نصّ الليل",
+    "input": "رسمي",
+    "expected": "Ihnen auch ein frohes neues Jahr!"
+  }
+]

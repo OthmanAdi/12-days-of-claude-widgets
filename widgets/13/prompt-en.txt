@@ -1,0 +1,3 @@
+Create a medium iPhone Home Screen widget in this Claude chat named «موقف السيارة». Use right-to-left Syrian Arabic labels with numbers and German text in their natural direction. Make a manual parking reminder. Display level P−2, pillar B17 and the landmark المصعد الأزرق. A button reveals the landmark, another hides it. Replace the entire card when the chat supplies a new parking spot. For missing details show مو مذكور and never inherit the old value. Use no GPS or maps. Fall back to a card with all fields visible.
+
+Use the supplied example only, without external services. Make the outcome readable without colour. If widget creation is unavailable, explain and give a text preview.

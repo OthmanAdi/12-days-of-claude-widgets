@@ -1,0 +1,22 @@
+[
+  {
+    "case": "الخيار الأوّل",
+    "input": "Ich bin langweilig.",
+    "expected": "أنا مملّ"
+  },
+  {
+    "case": "الخيار التاني",
+    "input": "Mir ist langweilig.",
+    "expected": "أنا زهقان"
+  },
+  {
+    "case": "عن رفيقك",
+    "input": "Ihm ist langweilig.",
+    "expected": "هو زهقان"
+  },
+  {
+    "case": "الفخّ مرّة تانية",
+    "input": "Er ist langweilig.",
+    "expected": "هو مملّ"
+  }
+]

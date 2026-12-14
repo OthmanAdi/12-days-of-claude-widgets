@@ -1,4 +1,4 @@
-# ١٢ يوم مع ويدجت Claude
+# ١٨ يوم مع ويدجت Claude
 
 كل يوم سؤال صغير من الحياة اليومية، وطلب بتقدر تنسخه وتغيّر أرقامه وتجرّبه عتلفونك. أنا عثمان عدي، مهندس ذكاء اصطناعي ومدرّب ببرلين. أول تجربة بلّشت بعلبة بقلاوة وشنطة سفر.
 
@@ -20,6 +20,14 @@
 | 10 | [شو بطبخ من هالبواقي؟](widgets/10/) | [بالعربي](widgets/10/prompt-ar.txt) | [English](widgets/10/prompt-en.txt) |
 | 11 | [الشاي بَرَد](widgets/11/) | [بالعربي](widgets/11/prompt-ar.txt) | [English](widgets/11/prompt-en.txt) |
 | 12 | [بأي بلد صارت نصّ الليل؟](widgets/12/) | [بالعربي](widgets/12/prompt-ar.txt) | [English](widgets/12/prompt-en.txt) |
+| 13 | [وين صفّيت السيارة؟](widgets/13/) | [بالعربي](widgets/13/prompt-ar.txt) | [English](widgets/13/prompt-en.txt) |
+| 14 | [شو اتّفقنا بآخر التسجيل؟](widgets/14/) | [بالعربي](widgets/14/prompt-ar.txt) | [English](widgets/14/prompt-en.txt) |
+| 15 | [بلحق خلّصها قبل الاجتماع؟](widgets/15/) | [بالعربي](widgets/15/prompt-ar.txt) | [English](widgets/15/prompt-en.txt) |
+| 16 | [طلب خصم ٢٠٪، شو بردّ؟](widgets/16/) | [بالعربي](widgets/16/prompt-ar.txt) | [English](widgets/16/prompt-en.txt) |
+| 17 | [أنا زهقان ولا أنا مملّ؟](widgets/17/) | [بالعربي](widgets/17/prompt-ar.txt) | [English](widgets/17/prompt-en.txt) |
+| 18 | [ليش عم يتمنّولي زحلقة؟](widgets/18/) | [بالعربي](widgets/18/prompt-ar.txt) | [English](widgets/18/prompt-en.txt) |
+
+بلّشنا بـ١٢ فكرة وكمّلنا بستّة لآخر السنة. [من الصوت للملاحظات](widgets/14/) و[التفاوض عالسعر](widgets/16/) فيهن أمثلة بتقدر تجرّبها بالشغل.
 
 ## كيف بتعمل نسختك؟
 
