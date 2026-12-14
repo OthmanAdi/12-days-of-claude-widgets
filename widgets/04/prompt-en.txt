@@ -1,0 +1,5 @@
+Create a medium Claude iPhone Home Screen widget named «بتفوت من الباب؟» in this regular chat. Use right-to-left Arabic labels with left-to-right numbers. Prioritize a legible result and use words as well as color. Create the widget itself without app code or a web page.
+
+Check a single clear doorway width of 80 cm. The upright box has a 90 × 75 cm footprint. Select «90 قدّام» by default or «75 قدّام» after a quarter turn on the floor before the door. Subtract the facing width from the clear opening. Negative means «ناقص 10 سم» using the absolute shortfall. Positive means «فاضل 5 سم بالمجموع» using total clearance. Zero means «عالقدّ، بلا فراغ». Label «عرض الفتحة بس». Assume adequate height, straight approach and turning space. Never promise passage along the entire route.
+
+Use only the manual example data above. No websites, connected apps, alerts or live refresh. Data edits happen in chat. If tap controls are unavailable, use this fallback. Show both orientations and their margins together. If widget creation is unavailable, say so and provide a text preview in chat.

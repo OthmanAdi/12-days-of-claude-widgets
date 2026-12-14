@@ -1,0 +1,5 @@
+Create a medium Claude iPhone Home Screen widget named «شو بتسمّوها ببيتكن؟» in this regular chat. Use right-to-left Arabic labels with left-to-right numbers. Prioritize a legible result and use words as well as color. Create the widget itself without app code or a web page.
+
+Make a picture puzzle. Draw a broad horizontal triangle topped by a curved hook using simple built-in lines to suggest a coat hanger. Start with the drawing and «شو بتسمّوها؟» only, no solutions. «كشف» reveals «بيت 1 • علّاقة», «بيت 2 • شمّاعة», «بيت 3 • مشجب» and «بيوت خيالية». «خبّي» returns to the drawing and question, hiding every answer. No flags, national associations or scoring. If drawing is unavailable use the clue «مثلّث إلو خطّاف ومنحطّ عليه القميص».
+
+Use only the manual example data above. No websites, connected apps, alerts or live refresh. Data edits happen in chat. If tap controls are unavailable, use this fallback. Show only the puzzle. Give the answers in chat when requested. If widget creation is unavailable, say so and provide a text preview in chat.

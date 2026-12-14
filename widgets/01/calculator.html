@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>بتساع البقلاوة؟</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8edda;color:#153a38;font:18px/1.6 system-ui,sans-serif}main{width:min(94%,510px);margin:7vh auto}fieldset{border:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}input,button{display:block;width:100%;margin:4px 0 15px;border:1px solid #738983;border-radius:12px;background:#fffaf0;color:inherit;padding:12px;font:inherit}input{direction:ltr;text-align:center}button{cursor:pointer}button[aria-pressed=true]{color:white;background:#15514d}section{border-radius:24px;padding:24px;color:#fffbef;background:#113d3d}output{font-weight:bold;font-size:32px;display:block;color:#a6f1c0}output.over{color:#ffb08d}a{color:inherit}small{display:block;margin-block:16px}
+</style>
+<main><h1>بتساع البقلاوة؟</h1><p>اكتب الأوزان بالغرام، وبعدين اختار علبة وحدة.</p>
+<fieldset>
+<label>الحدّ<input id="limit" type="number" min="0" value="23000"></label>
+<label>الشنطة<input id="bag" type="number" min="0" value="21800"></label>
+<label>الكبيرة<input id="large" type="number" min="0" value="1600"></label>
+<label>الصغيرة<input id="small" type="number" min="0" value="900"></label>
+<button data-box="large" aria-pressed="true">علبة كبيرة</button>
+<button data-box="small" aria-pressed="false">علبة صغيرة</button>
+</fieldset><section><div id="total"></div><output id="result" aria-live="polite"></output></section>
+<small>مثال من عثمان عدي · راجع الحدّ عتذكرتك.</small><a href="prompt-ar.txt">طلب الويدجت بالعربي</a></main>
+<script>
+let selection = 'large';
+const inputs = [...document.querySelectorAll('input')];
+const buttons = [...document.querySelectorAll('button')];
+function update() {
+  const values = Object.fromEntries(inputs.map(x => [x.id, x.valueAsNumber]));
+  const result = document.getElementById('result');
+  const total = document.getElementById('total');
+  for(const button of buttons) button.setAttribute('aria-pressed',String(button.dataset.box === selection));
+  if (Object.values(values).some(value => !Number.isSafeInteger(value) || value < 0 || value > 10000000)) {
+    result.textContent = 'اكتب كل وزن بالغرام، برقم صحيح موجب أو صفر';
+    total.textContent = '';
+    return;
+  }
+  const weight = values.bag + values[selection];
+  const left = values.limit - weight;
+  const arabic = n => n.toLocaleString('ar-EG');
+  result.className = left < 0 ? 'over' : '';
+  total.textContent = 'المجموع ' + arabic(weight) + ' غ';
+  result.textContent = left === 0 ? 'عالقدّ' : (left > 0 ? 'باقي ' : 'زايد ') + arabic(Math.abs(left)) + ' غ';
+}
+for(const input of inputs) input.oninput = update;
+for(const button of buttons) button.onclick = () => {selection = button.dataset.box; update()};
+update();
+</script></html>

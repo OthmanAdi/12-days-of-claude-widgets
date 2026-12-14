@@ -1,0 +1,5 @@
+Create a medium Claude iPhone Home Screen widget named «إمتى لازم فلّ؟» in this regular chat. Use right-to-left Arabic labels with left-to-right numbers. Prioritize a legible result and use words as well as color. Create the widget itself without app code or a web page.
+
+Assume a manually entered local train departure Saturday 00:18 with a five-minute buffer. Select «قصير • 8» walking minutes by default or «طريق طويل • 18». Convert departure to minutes since midnight and subtract walk and buffer once. If negative, add 1440 and step back a day, labeling «اليوم السابق». Show the exit weekday and zero-padded 24-hour time. Short is Saturday 00:05, long Friday 23:55. Keep the entered train departure and «موعد يدوي» visible. No countdown, tracking or alerts.
+
+Use only the manual example data above. No websites, connected apps, alerts or live refresh. Data edits happen in chat. If tap controls are unavailable, use this fallback. Show both exit days and times side by side under the respective walking durations. If widget creation is unavailable, say so and provide a text preview in chat.

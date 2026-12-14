@@ -1,0 +1,5 @@
+Create a medium Claude iPhone Home Screen widget named «الشاي بَرَد» in this regular chat. Use right-to-left Arabic labels with left-to-right numbers. Prioritize a legible result and use words as well as color. Create the widget itself without app code or a web page.
+
+Create a neutral text reminder for two people who already agreed on a cue. The first state contains only «الشاي بَرَد» and a «الجملة» control. No names, explanation of the agreement or messaging icons. On tap replace the entire line with «يسعد هالقعدة، بدنا نستأذن هلّق» and a «رجوع» control. Return restores the first state only. Manual changes only. No timer, microphone, temperature measurement, location, notification, messaging or sync.
+
+Use only the manual example data above. No websites, connected apps, alerts or live refresh. Data edits happen in chat. If tap controls are unavailable, use this fallback. Show only «الشاي بَرَد» on the Home Screen and keep the courtesy line in chat on request. If widget creation is unavailable, say so and provide a text preview in chat.

@@ -1,0 +1,22 @@
+[
+  {
+    "case": "large",
+    "input": "21800+1600",
+    "expected": "23400, 400 over"
+  },
+  {
+    "case": "small",
+    "input": "21800+900",
+    "expected": "22700, 300 spare"
+  },
+  {
+    "case": "fits",
+    "input": "21800+1200",
+    "expected": "23000, exact fit"
+  },
+  {
+    "case": "repeat",
+    "input": "large, small, small",
+    "expected": "22700, 300 spare"
+  }
+]

@@ -1,0 +1,5 @@
+Create a medium Claude iPhone Home Screen widget named «شو منطلب كلنا؟» in this regular chat. Use right-to-left Arabic labels with left-to-right numbers. Prioritize a legible result and use words as well as color. Create the widget itself without app code or a web page.
+
+Two friends order two servings of the same dish. One is vegetarian. All-in sample prices per person in euros are chicken shawarma 6 (nonvegetarian), falafel 8 (vegetarian), zaatar manakish 9 (vegetarian), in that order. Select a cap per person of «9 €» by default or «7 €». Keep only vegetarian items priced at or below the cap. Pick the cheapest, breaking ties in list order. Show dish, unit cost and double the unit cost for two. Default «فلافل • 8 € للشخص • 16 € للتنين». If none qualify replace the result with «ما في خيار للتنين». No ordering.
+
+Use only the manual example data above. No websites, connected apps, alerts or live refresh. Data edits happen in chat. If tap controls are unavailable, use this fallback. Show one line for each of the 9 and 7 euro caps. If widget creation is unavailable, say so and provide a text preview in chat.

@@ -1,0 +1,5 @@
+Create a medium Claude iPhone Home Screen widget named «تلات معايدات» in this regular chat. Use right-to-left Arabic labels with left-to-right numbers. Prioritize a legible result and use words as well as color. Create the widget itself without app code or a web page.
+
+Convert the selected city's local midnight 00:00 on 01/01/2027 to Berlin time. Assume winter UTC offsets Dubai +4, Damascus +3 and Berlin +1. Use «دبي» by default, «دمشق» and «برلين». Show selected city, offset, date and time above Berlin's equivalent date, time and offset. Subtract the selected UTC offset, then add one hour for Berlin. Preserve date and year rollover. Dubai maps to 31/12/2026 21:00 in Berlin, Damascus to 31/12/2026 22:00, Berlin to 01/01/2027 00:00. Label «فروق شتوية مفترضة». No countdown or alerts.
+
+Use only the manual example data above. No websites, connected apps, alerts or live refresh. Data edits happen in chat. If tap controls are unavailable, use this fallback. Show three labeled rows with each city, offset and the corresponding date and time in Berlin. If widget creation is unavailable, say so and provide a text preview in chat.
