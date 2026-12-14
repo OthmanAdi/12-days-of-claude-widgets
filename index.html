@@ -429,7 +429,9 @@ function show(){
     test.selectedIndex=0;
     showCase();
   }
-  const tracking="?utm_source=github&utm_medium=referral&utm_campaign=widgets12&utm_content=library_day_"+current.day;
+  const inbound = new URLSearchParams(location.search).get("utm_source");
+  const source = ["youtube", "instagram", "tiktok"].includes(inbound) ? inbound : "github";
+  const tracking="?utm_source="+source+"&utm_medium=referral&utm_campaign=widgets12&utm_content=library_day_"+current.day;
   get("news").href="https://othmanadi.com/newsletter/"+tracking+"#subscribe";
   get("training").href="https://othmanadi.com/learn/training.html"+tracking;
   refresh();
