@@ -1,5 +1,7 @@
 # بتساع البقلاوة؟
 
+[شوف حلقة البقلاوة عَ يوتيوب](https://youtube.com/shorts/5Vl0ePGP7Hg) · [جرّب نفس العلبتين](https://othmanadi.github.io/12-days-of-claude-widgets/#01)
+
 معك شنطة وزنها ٢١٫٨ كيلو، وحدّها ٢٣ كيلو. أيّ علبة بتاخد معك؟
 
 **[انسخ الطلب بالعربي](prompt-ar.txt) · [English prompt](prompt-en.txt) · [جرّب الحاسبة](calculator.html)**

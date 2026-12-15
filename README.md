@@ -1,8 +1,16 @@
 # ١٨ يوم مع ويدجت Claude
 
-كل يوم سؤال صغير من الحياة اليومية، وطلب بتقدر تنسخه وتغيّر أرقامه وتجرّبه عتلفونك. أنا عثمان عدي، مهندس ذكاء اصطناعي ومدرّب ببرلين. أول تجربة بلّشت بعلبة بقلاوة وشنطة سفر.
+شو يعني ويدجت؟ كرت صغير عَ الشاشة الرئيسية بيورجيك الجواب بلا ما تفتح التطبيق. مثلاً، بطلّ عَ تلفوني وبعرف إمتى فيني دقّ لأهلي بالشّام.
 
-**[جرّب حاسبة الشنطة ومكتبة الطلبات](https://othmanadi.github.io/12-days-of-claude-widgets/)** · [الطلب الأول بالعربي](widgets/01/prompt-ar.txt) · [First prompt in English](widgets/01/prompt-en.txt)
+أنا عثمان عدي، مهندس ذكاء اصطناعي ومدرّب ببرلين. بلّشت السلسلة بسؤال عن علبة بقلاوة وشنطة سفر. [شوف الحلقة عَ يوتيوب](https://youtube.com/shorts/5Vl0ePGP7Hg).
+
+## جرّبها هون
+
+التجارب بتشتغل بالمتصفّح. إذا عجبتك وحدة، انسخ طلبها بالعربي أو بالإنكليزي وغيّره عَ ذوقك بمحادثة Claude.
+
+- [بتساع البقلاوة؟](https://othmanadi.github.io/12-days-of-claude-widgets/#01) اختار العلبة الصغيرة وشوف قديش بيضلّ معك وزن.
+- [إمتى منحكي؟](https://othmanadi.github.io/12-days-of-claude-widgets/#02) غيّر وقت الفراغ ببرلين ودمشق. الأصفر بيورجيك إمتى التنين فاضيين.
+- [كيف بقول لأ عَ عزيمة؟](https://othmanadi.github.io/12-days-of-claude-widgets/#03) بدّل بين «لرفيقي» و«رسمي» وشوف كيف بيتغيّر الردّ.
 
 ## اختار سؤالك
 
@@ -49,6 +57,8 @@
 
 ## Reproduce an example
 
-Each folder has two prompts, a worked example and expected results. You can also download this repository and open `index.html` locally. Treat the results as checks for your own Claude output. The browser calculator is an independent example.
+Each folder has Arabic and English prompts, a worked example and four checks for your own Claude output. Try the [packing calculator](https://othmanadi.github.io/12-days-of-claude-widgets/#01), [call planner](https://othmanadi.github.io/12-days-of-claude-widgets/#02) or [invitation replies](https://othmanadi.github.io/12-days-of-claude-widgets/#03). These browser demos work offline too. Download the repository and open `index.html`.
+
+To adapt the call planner, edit `presets` in `index.html`. The two cities use a manual offset and same-day time windows. For the invitation, `setTone` chooses between two saved replies. The demo has no access to messages.
 
 [Official announcement](https://claude.com/resources/articles/make-widgets) · [Othman Adi](https://othmanadi.com/)
