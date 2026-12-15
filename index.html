@@ -286,6 +286,15 @@ li{margin:8px 0}
 #personalize{border:0}
 #personalize summary{font-size:15px;color:var(--gold)}
 #watch{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:700}
+#doorPlan{display:block;width:min(100%,388px);margin:4px auto;overflow:visible}
+#doorPlan text{fill:currentColor;font:700 14px Cairo,Arial,sans-serif}
+#boxWidth{color:#241508}
+#carton{transform-origin:160px 120px;transition:transform .35s ease}
+@media(prefers-reduced-motion:reduce){#carton{transition:none}}
+#aperture{width:100%;accent-color:var(--gold);height:34px;margin:0;cursor:pointer;direction:ltr}
+#sofaResult{font-size:clamp(18px,4.5vw,25px);text-align:center}
+#sofaResult[data-fit=spare]{color:#8ce5b5}
+#sofaResult[data-fit=short]{color:#ffb198}
 .extras{display:flex;align-items:center;flex-wrap:wrap;gap:4px 19px;margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
 .extras a{display:inline-flex;align-items:center;min-height:44px}
 footer{flex-wrap:wrap;gap:4px 16px;border-top:1px solid var(--line);margin:24px 0;padding-top:12px;font-size:16px}
@@ -408,6 +417,31 @@ nav bdi{color:var(--brand);font:700 14px JetMono,monospace}
 </div>
 <div class="resultbox" id="replyBox"><output id="reply" aria-live="polite"></output><small>إنت بتبعتها</small></div>
 </div>
+<div class="try" id="sofa" hidden>
+<p>الكنباية بخمسين يورو. بس كرتونتها <bdi dir="ltr">90 × 75</bdi> سم. جرّب لفّها قبل الباب.</p>
+<svg viewBox="0 0 320 205" id="doorPlan" aria-hidden="true">
+<path d="M4 35H316" stroke="#887354" stroke-dasharray="3 5"/>
+<path id="wall" stroke="#fbfaf7" stroke-width="9"/>
+<path id="guides" fill="none" stroke="#eac220" stroke-width="2" stroke-dasharray="5 5"/>
+<text id="openWidth" x="160" y="21" text-anchor="middle"></text>
+<g id="carton" fill="#e1a361" stroke="#512f1b" stroke-width="2">
+<rect x="88" y="60" width="144" height="120" rx="6"/>
+<path fill="#f3c38e" d="M88 66L160 120 232 66V174L160 120 88 174Z"/>
+<path stroke="#b37c48" d="M88 120H232" stroke-width="16"/>
+<path stroke="#5d3c21" d="M192 162h23m-17-5v-17m-4 5 4-5 4 5m7 12v-17m-4 5 4-5 4 5" fill="none"/>
+</g>
+<rect x="124" y="102" width="72" height="36" rx="8" fill="#fff3d4"/>
+<text id="boxWidth" x="160" y="125" text-anchor="middle"></text>
+</svg>
+<div class="row" role="group" aria-label="أيّ وجه قبال الباب؟">
+<button data-face="90" aria-pressed="true">٩٠ قدّام</button>
+<button data-face="75" aria-pressed="false">٧٥ قدّام</button>
+</div>
+<label for="aperture" class="numbers"><strong>عرض فتحة الباب</strong><b id="doorWidth"></b></label>
+<input type="range" min="60" max="110" step="1" value="80" id="aperture">
+<output class="resultbox" id="sofaResult" aria-live="polite"></output>
+<small>الرسمة من فوق. الفراغ محسوب عَ الجهتين سوا.</small>
+</div>
 <details id="moreCases" hidden><summary>جرّب الحالات الأربع وقارن النتيجة</summary></details>
 <div id="sample" hidden>
 <select id="test" aria-label="اختار تجربة"></select>
@@ -506,6 +540,24 @@ function setTone(tone){
   get("replyBox").classList.toggle("formal",formal);
 }
 for(const button of document.querySelectorAll("[data-tone]"))button.onclick=()=>setTone(button.dataset.tone);
+let faceWidth=90;
+function measureDoor(width){
+  faceWidth=width;
+  const door=get("aperture").valueAsNumber,left=160-door*.8,right=160+door*.8;
+  const spare=door-width;
+  for(const button of document.querySelectorAll("[data-face]"))button.setAttribute("aria-pressed",Number(button.dataset.face)===width);
+  get("carton").style.transform=width===90?"rotate(0deg)":"rotate(90deg)";
+  get("wall").setAttribute("d","M4 35H"+left+" M"+right+" 35H316");
+  get("guides").setAttribute("d","M"+left+" 40V197 M"+right+" 40V197");
+  get("doorWidth").textContent=get("openWidth").textContent=number(door)+" سم";
+  get("boxWidth").textContent=number(width)+" سم";
+  get("aperture").setAttribute("aria-valuetext",number(door)+" سم");
+  const result=get("sofaResult");
+  result.dataset.fit=spare>0?"spare":spare<0?"short":"exact";
+  result.textContent=spare>0?"فاضل "+number(spare)+" سم بالمجموع":spare<0?"ناقص "+number(-spare)+" سم":"عالقدّ، بلا فراغ";
+}
+get("aperture").oninput=()=>measureDoor(faceWidth);
+for(const button of document.querySelectorAll("[data-face]"))button.onclick=()=>measureDoor(Number(button.dataset.face));
 function showCase(){
   const item=current.tests[test.selectedIndex];
   for(const [id,value] of [["input",item.input],["answer",item.expected]]){
@@ -543,14 +595,16 @@ function show(){
   for(const id of ["weights","baklava","checks"]) get(id).hidden=!first;
   get("art").toggleAttribute("hidden",!first);
   get("sample").hidden=first;
-  const call=current.day==="02",invite=current.day==="03";
+  const call=current.day==="02",invite=current.day==="03",sofa=current.day==="04";
   get("call").hidden=!call;
   get("invite").hidden=!invite;
-  get("moreCases").hidden=!(call||invite);
+  get("sofa").hidden=!sofa;
+  get("moreCases").hidden=!(call||invite||sofa);
   get("moreCases").open=false;
-  (call||invite?get("moreCases"):document.querySelector(".demo")).append(get("sample"));
+  (call||invite||sofa?get("moreCases"):document.querySelector(".demo")).append(get("sample"));
   if(call){get("personalize").open=false;setPeriod("normal")}
   if(invite)setTone("friend");
+  if(sofa){get("aperture").value="80";measureDoor(90)}
   if(first) weigh(1600);
   else{
     test.replaceChildren(...current.tests.map(item=>new Option(item.case)));

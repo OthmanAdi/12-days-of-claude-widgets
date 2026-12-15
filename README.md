@@ -11,6 +11,7 @@
 - [بتساع البقلاوة؟](https://othmanadi.github.io/12-days-of-claude-widgets/#01) اختار العلبة الصغيرة وشوف قديش بيضلّ معك وزن.
 - [إمتى منحكي؟](https://othmanadi.github.io/12-days-of-claude-widgets/#02) غيّر وقت الفراغ ببرلين ودمشق. الأصفر بيورجيك إمتى التنين فاضيين.
 - [كيف بقول لأ عَ عزيمة؟](https://othmanadi.github.io/12-days-of-claude-widgets/#03) بدّل بين «لرفيقي» و«رسمي» وشوف كيف بيتغيّر الردّ.
+- [كنباية بخمسين يورو، بتفوت من الباب؟](https://othmanadi.github.io/12-days-of-claude-widgets/#04) لفّ الكرتونة ربع لفّة وغيّر عرض الفتحة.
 
 ## حلقتين زيادة
 
