@@ -1,0 +1,7 @@
+In this regular Claude chat, create a medium iPhone Home Screen widget named «بعد المكالمة». Use right-to-left Arabic text. Create the widget itself without a web page or app code.
+
+Show three manually supplied fields. The deliverable is «تلات فيديوهات», the delivery day is «الخميس» and the price starts missing. Show a red price row with a question mark and the word «ناقص». Display «٣٠٠ يورو للتلاتة؟» separately as a question for the client. Keep the amount out of the price field until I mark confirmation.
+
+Give me two states, «لسّا ما أكّد» and «أكّد المجموع». Only after I manually choose «أكّد المجموع», replace the missing price with «٣٠٠ يورو للتلاتة» and remove the question. This is EUR 300 total for all three videos. Switching back to «لسّا ما أكّد» clears the amount and restores the warning and question. Repeat taps leave the state unchanged. Keep both the deliverable and deadline constant.
+
+Use only this manual example. No call recording, messages, outreach, payments, invoices or connected services. Never infer confirmation. If taps are unavailable, show the two states side by side with separate labels. If widget creation is unavailable, tell me and show a text preview here.

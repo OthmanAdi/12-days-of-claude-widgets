@@ -1,0 +1,7 @@
+In this regular Claude chat, create a medium iPhone Home Screen widget called «مين عيد ميلاده أقرب؟» with right-to-left Arabic text. Create the widget itself without a web page or app code.
+
+Use one fictional December. Rami (رامي) has a birthday on the 17th and loves chess. Sara (سارة) has a birthday on the 20th and loves hiking in the mountains. Let me pick the example day from 15, 17, 18 and 20, starting on 15. Choose the earliest birthday on or after that day. Subtract the selected day from the birthday. Display «اليوم عيده» or «اليوم عيدها» for zero and «باقي يومين» for two. Show only that person's name, date, time remaining, hobby and one suggested greeting.
+
+For Rami use «كلّ سنة وإنت سالم، لسّا بدّي آخد تاري بالشطرنج!» and for Sara use «كلّ سنة وإنتِ سالمة، شو رأيك نطلع عَ الجبل سوا؟». A new day replaces the whole result. Selecting the same day again leaves it unchanged.
+
+Use only these fixed examples. No automatic date updates, contact or calendar access, reminders, sending messages or network requests. If taps are unavailable, show the 15th and 18th side by side with their greetings. If widget creation is unavailable, tell me and show a text preview here.

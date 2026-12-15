@@ -12,6 +12,11 @@
 - [إمتى منحكي؟](https://othmanadi.github.io/12-days-of-claude-widgets/#02) غيّر وقت الفراغ ببرلين ودمشق. الأصفر بيورجيك إمتى التنين فاضيين.
 - [كيف بقول لأ عَ عزيمة؟](https://othmanadi.github.io/12-days-of-claude-widgets/#03) بدّل بين «لرفيقي» و«رسمي» وشوف كيف بيتغيّر الردّ.
 
+## حلقتين زيادة
+
+- [مين عيده أقرب؟](https://othmanadi.github.io/12-days-of-claude-widgets/bonus/01/) غيّر اليوم وشوف كيف صارت المعايدة دعوة للعب الشطرنج. [الطلب بالعربي](bonus/01/prompt-ar.txt) · [English](bonus/01/prompt-en.txt)
+- [شو نسينا بالمكالمة؟](https://othmanadi.github.io/12-days-of-claude-widgets/bonus/02/) تلات فيديوهات للخميس. طيّب، بقدّيش؟ [الطلب بالعربي](bonus/02/prompt-ar.txt) · [English](bonus/02/prompt-en.txt)
+
 ## اختار سؤالك
 
 | اليوم | الفكرة والتجربة | الطلب | English |
