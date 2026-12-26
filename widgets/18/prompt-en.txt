@@ -1,3 +1,17 @@
-Create a medium iPhone Home Screen widget in this Claude chat named «ترجمة المعايدات». Use right-to-left Syrian Arabic labels with numbers and German text in their natural direction. Make an Arabic New Year phrase card for replying to a German greeting. Use manual switches for before or after midnight and friend or formal. Before midnight show Einen guten Rutsch! and explain the intended wish for a good start to the new year in Syrian Arabic. Respond Danke, dir auch! or Danke, Ihnen auch! respectively. After midnight show Frohes neues Jahr! with سنة سعيدة and reply Dir auch ein frohes neues Jahr! or Ihnen auch ein frohes neues Jahr! Render the German lines LTR. No inbox access, automatic switch or sending. If buttons are unavailable show one card per time with both replies.
+Please make a medium iPhone Home Screen widget called «ترجمة المعايدات». Label the incoming greeting «المعايدة» and my reply «ردّي» in RTL Syrian Arabic. Keep German on separate LTR lines. Start before midnight, formal.
 
-Use the supplied example only, without external services. Make the outcome readable without colour. If widget creation is unavailable, explain and give a text preview.
+Before midnight, «بداية سنة حلوة»
+Guten Rutsch!
+Formal
+Danke, Ihnen auch!
+Friend
+Danke, dir auch!
+
+After midnight, «سنة سعيدة»
+Frohes neues Jahr!
+Formal
+Ihnen auch ein frohes neues Jahr!
+Friend
+Dir auch ein frohes neues Jahr!
+
+These are example replies. Let me manually select the time and recipient independently if supported. Without buttons or a widget, show the greetings and both replies for each time as text in chat. No message or clock access, automatic changes or sending.

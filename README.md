@@ -1,4 +1,4 @@
-# ١٨ يوم مع ويدجت Claude
+# ٢١ ويدجت للآيفون مع Claude
 
 شو يعني ويدجت؟ كرت صغير عَ الشاشة الرئيسية بيورجيك الجواب بلا ما تفتح التطبيق. مثلاً، بطلّ عَ تلفوني وبعرف إمتى فيني دقّ لأهلي بالشّام.
 
@@ -35,13 +35,16 @@
 | 11 | [الشاي بَرَد](widgets/11/) | [بالعربي](widgets/11/prompt-ar.txt) | [English](widgets/11/prompt-en.txt) |
 | 12 | [بأي بلد صارت نصّ الليل؟](widgets/12/) | [بالعربي](widgets/12/prompt-ar.txt) | [English](widgets/12/prompt-en.txt) |
 | 13 | [وين صفّيت السيارة؟](widgets/13/) | [بالعربي](widgets/13/prompt-ar.txt) | [English](widgets/13/prompt-en.txt) |
-| 14 | [شو اتّفقنا بآخر التسجيل؟](widgets/14/) | [بالعربي](widgets/14/prompt-ar.txt) | [English](widgets/14/prompt-en.txt) |
+| 14 | [التلاتا ولا الأربعا؟ شو اتّفقنا؟](widgets/14/) | [بالعربي](widgets/14/prompt-ar.txt) | [English](widgets/14/prompt-en.txt) |
 | 15 | [بلحق خلّصها قبل الاجتماع؟](widgets/15/) | [بالعربي](widgets/15/prompt-ar.txt) | [English](widgets/15/prompt-en.txt) |
 | 16 | [طلب خصم ٢٠٪، شو بردّ؟](widgets/16/) | [بالعربي](widgets/16/prompt-ar.txt) | [English](widgets/16/prompt-en.txt) |
 | 17 | [أنا زهقان ولا أنا مملّ؟](widgets/17/) | [بالعربي](widgets/17/prompt-ar.txt) | [English](widgets/17/prompt-en.txt) |
 | 18 | [ليش عم يتمنّولي زحلقة؟](widgets/18/) | [بالعربي](widgets/18/prompt-ar.txt) | [English](widgets/18/prompt-en.txt) |
+| 19 | [تلات هدايا لتلاتة… مين نسيت؟](widgets/19/) | [بالعربي](widgets/19/prompt-ar.txt) | [English](widgets/19/prompt-en.txt) |
+| 20 | [التنين بالمطار… ليش ما عم نشوف بعض؟](widgets/20/) | [بالعربي](widgets/20/prompt-ar.txt) | [English](widgets/20/prompt-en.txt) |
+| 21 | [«نهائي» و«نهائي نهائي»… أيّ واحد ببعت؟](widgets/21/) | [بالعربي](widgets/21/prompt-ar.txt) | [English](widgets/21/prompt-en.txt) |
 
-بلّشنا بـ١٢ فكرة وكمّلنا بستّة لآخر السنة. [من الصوت للملاحظات](widgets/14/) و[التفاوض عالسعر](widgets/16/) فيهن أمثلة بتقدر تجرّبها بالشغل.
+بلّشنا بـ١٢ فكرة وكفّينا. بالحلقة [١٤](widgets/14/) جرّب تشيل الساعة من الملاحظة، وبالحلقة [٢١](widgets/21/) شوف شو بصير إذا سحبوا الموافقة عالملفّ.
 
 ## كيف بتعمل نسختك؟
 

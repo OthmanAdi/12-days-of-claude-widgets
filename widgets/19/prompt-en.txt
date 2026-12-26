@@ -1,0 +1,5 @@
+Please make a medium iPhone Home Screen widget called «توزيع الهدايا». Use RTL Syrian Arabic, visible numbers and text. My fictional list is رامي, لينا, سارة, in that order. The goal is exactly one gift each. My three handwritten labels in order are رامي, لينا, رامي.
+
+Show each person's gift count, including zero, how many people have a gift, who has none and who has extras. Count each person once for coverage. Ask about any blank or unknown label. Never allocate it by guessing. Show «كلّ واحد إله هدية» only when all labels are known and every person has exactly one.
+
+If supported, let me change just the third label from رامي to سارة and reset. Without controls show before and after. Without a widget, show the comparison as text in chat. Recount each new label list from scratch. No contact access or sending.

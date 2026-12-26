@@ -1,0 +1,5 @@
+Please make a medium iPhone Home Screen widget called «النسخة الموافَق عليها». Use RTL Syrian Arabic, with version IDs LTR. These are manually entered, fictional decisions. V3 «نهائي» has explicit current approval. V4 «نهائي نهائي» is pending. Print each status in words.
+
+Select a version only when it alone has current explicit approval. Withdrawal cancels that approval. Ignore filenames and recency. If neither is approved show «استنّى». If both are approved ask which one to deliver. Ask about missing status before selecting. No check on a pending version or a version whose approval was withdrawn.
+
+If supported, let me compare the initial case, then withdrawal of V3 while V4 is pending, then approval of V4 while V3 stays withdrawn, and reset. Otherwise display the three states in order. Without a widget, show them as text in chat. Never access files, grant approval or send anything.

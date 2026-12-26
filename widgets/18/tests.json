@@ -1,22 +1,22 @@
 [
   {
-    "case": "قبل نصّ الليل",
-    "input": "رفيق",
-    "expected": "Danke, dir auch!"
-  },
-  {
-    "case": "قبل نصّ الليل",
-    "input": "رسمي",
+    "case": "قبل نصّ الليل، رسمي",
+    "input": "Guten Rutsch!",
     "expected": "Danke, Ihnen auch!"
   },
   {
-    "case": "بعد نصّ الليل",
-    "input": "رفيق",
+    "case": "بعد نصّ الليل، رسمي",
+    "input": "Frohes neues Jahr!",
+    "expected": "Ihnen auch ein frohes neues Jahr!"
+  },
+  {
+    "case": "بعد نصّ الليل، رفيق",
+    "input": "Frohes neues Jahr!",
     "expected": "Dir auch ein frohes neues Jahr!"
   },
   {
-    "case": "بعد نصّ الليل",
-    "input": "رسمي",
-    "expected": "Ihnen auch ein frohes neues Jahr!"
+    "case": "قبل نصّ الليل، رفيق",
+    "input": "Guten Rutsch!",
+    "expected": "Danke, dir auch!"
   }
 ]

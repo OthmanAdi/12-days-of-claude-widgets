@@ -1,0 +1,5 @@
+Please make a medium iPhone Home Screen widget called «نقطة اللقا». Use RTL Syrian Arabic with LTR terminal and door codes. In this fictional airport, departures are upstairs and arrivals downstairs. My manual entries are driver at T1, upstairs, door B and traveller at T1, downstairs, door A.
+
+Compare terminal, floor and door for both. Name every mismatch. Ask for each missing or whitespace-only field, e.g. «أيّ باب؟» even when both doors are blank. Use «نفس نقطة اللقا حسب المكتوب» only if all six fields are supplied and all three pairs match. Use words, not just colour. Do not claim the people actually met.
+
+If supported, let me change only the traveller’s floor to upstairs, then only their door to B, and reset. Otherwise show all three cases. Without a widget, show them as text in chat. Treat each new example independently, with no carry-over. No location access, tracking, calling or messaging.

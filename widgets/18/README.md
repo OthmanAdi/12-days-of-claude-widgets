@@ -1,22 +1,22 @@
 # ليش عم يتمنّولي زحلقة؟
 
-اختار الوقت وطريقة الحكي بإيدك. الجملة ترجمة للمعنى، والردّ إنت بتبعته.
+«Guten Rutsch!» معايدة بتتمنّالك بداية سنة حلوة. أنا بختار الوقت ولمين عم ردّ. هالردود أمثلة.
 
-## جرّبها عالآيفون
+## جرّبها بإيدك
 
-١. انسخ [الطلب بالعربي](prompt-ar.txt) أو [بالإنكليزي](prompt-en.txt) على محادثة عادية بآخر إصدار من تطبيق Claude. الميزة تجريبية على Pro وMax وUltra، وبدها iOS 26.4 أو أحدث.
+بالمثال اخترت «رسمي». قبل نصّ الليل وصلني <bdi dir="ltr">Guten Rutsch!</bdi> وبعده وصلني <bdi dir="ltr">Frohes neues Jahr!</bdi> شو بردّ بكلّ حالة؟ خلّي الوقت بعد نصّ الليل وبدّل «رسمي» لـ«رفيق».
 
-٢. بعد ما تجهز، اضغط مطوّل عالشاشة الرئيسية. اختار Edit، بعدين Add Widget، وبعدها Claude. اسحب لقسم Widgets وجرّب الحجم الوسط. اضغط Add Widget وبعدها Choose واختار «ترجمة المعايدات». [خطوات Claude](https://support.claude.com/en/articles/18999074)
-
-٣. غيّر المثال بالمحادثة وقارن النتيجة بالجدول. شكل الويدجت ممكن يختلف من جهاز للتاني.
+انسخ [الطلب بالعربي](prompt-ar.txt) أو [بالإنكليزي](prompt-en.txt) وحطّه بمحادثة Claude. إذا ما فيك تعمل ويدجت، جرّبها كنصّ بنفس المحادثة.
 
 ## أربع تجارب
 
 | التجربة | جرّب | الجواب المتوقّع |
 |---|---|---|
-| قبل نصّ الليل | رفيق | Danke, dir auch! |
-| قبل نصّ الليل | رسمي | Danke, Ihnen auch! |
-| بعد نصّ الليل | رفيق | Dir auch ein frohes neues Jahr! |
-| بعد نصّ الليل | رسمي | Ihnen auch ein frohes neues Jahr! |
+| قبل نصّ الليل، رسمي | <bdi dir="ltr">Guten Rutsch!</bdi> | <bdi dir="ltr">Danke, Ihnen auch!</bdi> |
+| بعد نصّ الليل، رسمي | <bdi dir="ltr">Frohes neues Jahr!</bdi> | <bdi dir="ltr">Ihnen auch ein frohes neues Jahr!</bdi> |
+| بعد نصّ الليل، رفيق | <bdi dir="ltr">Frohes neues Jahr!</bdi> | <bdi dir="ltr">Dir auch ein frohes neues Jahr!</bdi> |
+| قبل نصّ الليل، رفيق | <bdi dir="ltr">Guten Rutsch!</bdi> | <bdi dir="ltr">Danke, dir auch!</bdi> |
+
+تأكّد إنّك عم تقرا سطر «ردّي». إذا بعدك شايف <bdi dir="ltr">Ihnen</bdi> بعد ما اخترت «رفيق»، راجع لمين عم تردّ.
 
 [ملف الاختبارات](tests.json) · [كل الأفكار](../../README.md)

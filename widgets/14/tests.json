@@ -1,22 +1,22 @@
 [
   {
     "case": "تصحيح صريح",
-    "input": "Dienstag. Nein, am Mittwoch um zehn.",
-    "expected": "لينا تبعت العرض، الأربعا 10:00 صباحاً"
+    "input": "Lina schickt das Angebot am Dienstag. Nein, am Mittwoch um zehn Uhr morgens.",
+    "expected": "لينا تبعت العرض، الأربعا 10:00 الصبح. الدليل «am Mittwoch um zehn Uhr morgens»."
   },
   {
-    "case": "الدليل",
-    "input": "اضغط «الدليل»",
-    "expected": "am Mittwoch um zehn"
+    "case": "مين وشو ناقصين",
+    "input": "Dienstag. Nein, am Mittwoch um zehn Uhr morgens.",
+    "expected": "مين؟ مو مذكور. شو؟ مو مذكور. الأربعا 10:00 الصبح."
   },
   {
-    "case": "ساعة ناقصة",
-    "input": "لينا تبعت العرض الأربعا",
-    "expected": "الأربعا، خانة الساعة «مو مذكور»"
+    "case": "بلا ساعة",
+    "input": "لينا رح تبعت العرض التلاتا. لأ، الأربعا.",
+    "expected": "لينا تبعت العرض، الأربعا. الساعة «مو مذكور»."
   },
   {
     "case": "يومين محتملين",
-    "input": "لينا تبعت العرض التلاتا أو الأربعا",
-    "expected": "الموعد بحاجة لتأكيد"
+    "input": "لينا رح تبعت العرض التلاتا أو الأربعا.",
+    "expected": "لينا تبعت العرض. اليوم «بحاجة لتأكيد». الساعة «مو مذكور»."
   }
 ]

@@ -1,3 +1,11 @@
-Create a medium iPhone Home Screen widget in this Claude chat named «تعلّم الألماني». Use right-to-left Syrian Arabic labels with numbers and German text in their natural direction. Make a two-round German quiz for an Arabic speaker. Ask for أنا زهقان. Show Ich bin langweilig. and Mir ist langweilig. Hide the answer until a choice. Explain in Syrian Arabic that the first means I am boring and the second I am bored. Next ask for هو زهقان, with Er ist langweilig. and Ihm ist langweilig. Give the same contrast for him. Reset to the hidden first question. Render German LTR on separate lines. If no interaction is available keep the prompt on screen and give feedback in chat after the attempt.
+Please make a medium iPhone Home Screen widget called «تعلّم الألماني». Use RTL Syrian Arabic, with each German option on its own LTR line. Keep the order below and ask one question at a time.
 
-Use the supplied example only, without external services. Make the outcome readable without colour. If widget creation is unavailable, explain and give a text preview.
+How do I say «أنا زهقان»?
+1. Ich bin langweilig.
+2. Mir ist langweilig.
+
+After I choose, translate my actual choice. The first means «أنا مملّ» and the second «أنا زهقان». Now ask how to say «هو زهقان».
+1. Ihm ist langweilig.
+2. Er ist langweilig.
+
+Here the first means «هو زهقان» and the second «هو مملّ». Explain briefly in Syrian Arabic who feels bored and who is described as boring. Hide each answer until I try. If supported, offer selection and restart. Without controls or a widget, show one plain-text question and wait for my reply in chat before revealing the answer. Use only these sentences.
